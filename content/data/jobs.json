@@ -1,0 +1,395 @@
+{
+  "link1": {
+    "text": "Skip to main content",
+    "href": "#main",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "We never charge candidates to apply.",
+  "text2": "27",
+  "text3": "new roles added this week",
+  "text4": "Overseas hiring open for UAE, Qatar, Saudi Arabia, Singapore & Japan",
+  "text5": "Free CV review —",
+  "link2": {
+    "text": "send it on WhatsApp",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text6": "Office open Sat–Thu, 9am–7pm",
+  "image1": {
+    "src": "/assets/img/logo-mark-light.svg",
+    "alt": "",
+    "title": null,
+    "width": 38,
+    "height": 38,
+    "loading": "lazy"
+  },
+  "image2": {
+    "src": "/assets/img/logo-mark-dark.svg",
+    "alt": "",
+    "title": null,
+    "width": 38,
+    "height": 38,
+    "loading": "lazy"
+  },
+  "text7": "CareerBridge",
+  "text8": "BD",
+  "text9": "Verified",
+  "link3": {
+    "text": "Find jobs",
+    "href": "/jobs",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link4": {
+    "text": "Overseas",
+    "href": "/jobs?type=Overseas",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link5": {
+    "text": "Companies",
+    "href": "/#companies",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link6": {
+    "text": "Employers",
+    "href": "/employers",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link7": {
+    "text": "Career tips",
+    "href": "/#tips",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text10": "0",
+  "link8": {
+    "text": "WhatsApp us",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "image3": {
+    "src": "/assets/img/logo-mark-light.svg",
+    "alt": "",
+    "title": null,
+    "width": 38,
+    "height": 38,
+    "loading": "lazy"
+  },
+  "image4": {
+    "src": "/assets/img/logo-mark-dark.svg",
+    "alt": "",
+    "title": null,
+    "width": 38,
+    "height": 38,
+    "loading": "lazy"
+  },
+  "text11": "CareerBridge",
+  "text12": "BD",
+  "link9": {
+    "text": "Find jobs",
+    "href": "/jobs",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link10": {
+    "text": "Overseas",
+    "href": "/jobs?type=Overseas",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link11": {
+    "text": "Companies",
+    "href": "/#companies",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link12": {
+    "text": "Employers",
+    "href": "/employers",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link13": {
+    "text": "Career tips",
+    "href": "/#tips",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link14": {
+    "text": "Policies",
+    "href": "/policy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text13": "Dark theme",
+  "link15": {
+    "text": "Chat on WhatsApp",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text14": "We never charge candidates to apply. Office: Sat–Thu, 9am–7pm.",
+  "link16": {
+    "text": "Home",
+    "href": "/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text15": "Find jobs",
+  "text16": "Every open role,",
+  "text17": "in one honest list.",
+  "text18": "Filter by field, district, work type and salary. Each listing shows the real deadline — expired roles stay visible but closed.",
+  "text19": "Keyword",
+  "text20": "Location",
+  "text21": "Any location",
+  "text22": "Field",
+  "text23": "Any field",
+  "text24": "Search",
+  "link17": {
+    "text": "Overseas",
+    "href": "/jobs?type=Overseas",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link18": {
+    "text": "Remote",
+    "href": "/jobs?type=Remote",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link19": {
+    "text": "Urgent",
+    "href": "/jobs?urgent=1",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link20": {
+    "text": "Closing soon",
+    "href": "/jobs?sort=deadline",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text25": "Filters",
+  "text26": "Reset all",
+  "text27": "Work type",
+  "text28": "Experience",
+  "text29": "Field",
+  "text30": "Location",
+  "text31": "Minimum salary",
+  "text32": "Any salary",
+  "text33": "per month",
+  "text34": "Minimum monthly salary",
+  "text35": "Posted within",
+  "text36": "Hide expired roles",
+  "text37": "Show",
+  "text38": "0",
+  "text39": "jobs",
+  "text40": "Filters stay in the URL, so the link is shareable.",
+  "text41": "Loading jobs…",
+  "text42": "Filters",
+  "text43": "0",
+  "text44": "Sort",
+  "text45": "Newest first",
+  "text46": "Highest salary",
+  "text47": "Deadline soonest",
+  "text48": "Best match",
+  "text49": "No roles match those filters",
+  "text50": "Try removing a filter, widening the salary range, or searching a different district. New roles are added every week.",
+  "text51": "Clear all filters",
+  "link21": {
+    "text": "Ask a recruiter",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text52": "Show more jobs",
+  "text53": "Not finding your role?",
+  "text54": "Send your CV on WhatsApp and we will shortlist you for upcoming roles.",
+  "link22": {
+    "text": "Send CV",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "image5": {
+    "src": "/assets/img/logo-mark-dark.svg",
+    "alt": "",
+    "title": null,
+    "width": 38,
+    "height": 38,
+    "loading": "lazy"
+  },
+  "text55": "CareerBridge",
+  "text56": "BD",
+  "text57": "A Dhaka recruitment agency placing candidates in local and overseas roles since 2016. Screened by people, applied for on WhatsApp, managed manually end to end.",
+  "text58": "Candidates",
+  "link23": {
+    "text": "Find jobs",
+    "href": "/jobs",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link24": {
+    "text": "Overseas jobs",
+    "href": "/jobs?type=Overseas",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link25": {
+    "text": "Career tips",
+    "href": "/#tips",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link26": {
+    "text": "Saved jobs",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link27": {
+    "text": "Fees & safety",
+    "href": "/#faq",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text59": "Employers",
+  "link28": {
+    "text": "Post a job",
+    "href": "/employers",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link29": {
+    "text": "Our services",
+    "href": "/employers#services",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link30": {
+    "text": "Pricing note",
+    "href": "/employers#pricing",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link31": {
+    "text": "Terms for employers",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link32": {
+    "text": "Fee & refund policy",
+    "href": "/policy#refund",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text60": "Contact",
+  "text61": "WhatsApp",
+  "text62": "Tap to chat · replies until 9pm",
+  "text63": "Get new job alerts on WhatsApp",
+  "text64": "Pick a field — we send one short digest a week. No calls, no spam.",
+  "text65": "Field for alerts",
+  "text66": "Choose a field",
+  "text67": "Join",
+  "text68": "How it works",
+  "text69": "Search",
+  "text70": "Apply on WhatsApp",
+  "text71": "Interview",
+  "text72": "Hired",
+  "text73": "We never charge candidates to apply.",
+  "text74": "2026",
+  "text75": "CareerBridge BD",
+  "text76": ". All rights reserved.",
+  "text77": "A demo theme — all employers are fictional.",
+  "link33": {
+    "text": "Privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link34": {
+    "text": "Terms",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link35": {
+    "text": "Refunds",
+    "href": "/policy#refund",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link36": {
+    "text": "Service delivery",
+    "href": "/policy#delivery",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text78": "Manual screening",
+  "text79": "No candidate fees",
+  "text80": "BAIRA partner",
+  "text81": "BD jobs · 61 districts",
+  "text82": "Saved jobs",
+  "text83": "0",
+  "text84": "role(s) saved in this browser",
+  "link37": {
+    "text": "Browse more jobs",
+    "href": "/jobs",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text85": "Clear",
+  "text86": "Saved jobs stay in this browser only.",
+  "link38": {
+    "text": "Privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text87": "Need help finding a job?"
+}

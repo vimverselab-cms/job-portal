@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Company photo unavailable">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="800" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#EEF3FF"/>
+      <stop offset="1" stop-color="#DCE7FB"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <g fill="none" stroke="#9DB4DE" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="430" y="300" width="340" height="220" rx="26"/>
+    <path d="M430 370h340M600 300v-46h120v46"/>
+    <path d="M500 430h60M640 430h60"/>
+  </g>
+  <text x="600" y="596" text-anchor="middle" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="30" font-weight="700" fill="#6C7FA6">Office photo coming soon</text>
+</svg>

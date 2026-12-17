@@ -1,0 +1,60 @@
+{
+  "title": "Find Jobs in Bangladesh & Overseas — CareerBridge BD",
+  "description": "Search 35+ screened jobs by field, district, shift and salary. Filter by full-time, part-time, remote or overseas, then apply on WhatsApp with one short form.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=1200&h=630&q=80",
+  "imageAlt": null,
+  "og": {
+    "title": "Find Jobs in Bangladesh & Overseas — CareerBridge BD",
+    "description": "Screened jobs by field, district and salary. Apply on WhatsApp — no candidate fees, ever.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Find Jobs in Bangladesh & Overseas — CareerBridge BD",
+    "description": "Screened jobs by field, district and salary. Apply on WhatsApp — no candidate fees."
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "Jobs at CareerBridge BD",
+    "description": "Screened job listings in Bangladesh and overseas, filtered by field, district, work type and salary.",
+    "url": "https://careerbridgebd.com/jobs.html",
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "CareerBridge BD",
+      "url": "https://careerbridgebd.com/"
+    },
+    "about": {
+      "@type": "Thing",
+      "name": "Recruitment and job placement"
+    },
+    "breadcrumb": {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://careerbridgebd.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Find jobs",
+          "item": "https://careerbridgebd.com/jobs.html"
+        }
+      ]
+    }
+  },
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#ffffff\" id=\"theme-color\">",
+    "<meta name=\"theme-color\" content=\"#ffffff\" media=\"(prefers-color-scheme: light)\">",
+    "<meta name=\"theme-color\" content=\"#080d19\" media=\"(prefers-color-scheme: dark)\">"
+  ]
+}

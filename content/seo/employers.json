@@ -1,0 +1,85 @@
+{
+  "title": "Hire Staff in Bangladesh & Overseas — CareerBridge BD",
+  "description": "Permanent, bulk and overseas hiring for employers. Post a role brief on WhatsApp — our team screens candidates, arranges interviews and reports back in one business day.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=1200&h=630&q=80",
+  "imageAlt": null,
+  "og": {
+    "title": "Hire Staff in Bangladesh & Overseas — CareerBridge BD",
+    "description": "Screened shortlists for permanent, bulk and overseas roles. Post a brief on WhatsApp and we reply within a business day.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Hire Staff in Bangladesh & Overseas — CareerBridge BD",
+    "description": "Screened shortlists for permanent, bulk and overseas roles. Post a brief on WhatsApp."
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "CareerBridge BD — Employer Services",
+    "description": "Recruitment services for employers: permanent hiring, bulk and overseas hiring, payroll and compliance support.",
+    "url": "https://careerbridgebd.com/employers.html",
+    "areaServed": [
+      "Bangladesh",
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Qatar",
+      "Singapore",
+      "Japan"
+    ],
+    "provider": {
+      "@type": "EmploymentAgency",
+      "name": "CareerBridge BD",
+      "telephone": "+880258814477",
+      "email": "hello@careerbridgebd.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Level 5, House 42, Road 11, Block F, Banani",
+        "addressLocality": "Dhaka",
+        "postalCode": "1213",
+        "addressCountry": "BD"
+      }
+    },
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Recruitment services",
+      "itemListElement": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Permanent hiring",
+            "description": "Screened shortlists for permanent roles from officer to manager level."
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Bulk and overseas hiring",
+            "description": "Volume recruitment for factories, projects and Gulf hospitality with document and visa coordination."
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Payroll and compliance",
+            "description": "Payroll processing, attendance records and labour-law documentation support."
+          }
+        }
+      ]
+    }
+  },
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#ffffff\" id=\"theme-color\">",
+    "<meta name=\"theme-color\" content=\"#ffffff\" media=\"(prefers-color-scheme: light)\">",
+    "<meta name=\"theme-color\" content=\"#080d19\" media=\"(prefers-color-scheme: dark)\">"
+  ]
+}

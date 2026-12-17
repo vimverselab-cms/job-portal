@@ -1,0 +1,499 @@
+{
+  "link1": {
+    "text": "Skip to main content",
+    "href": "#main",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "We never charge candidates to apply.",
+  "text2": "27",
+  "text3": "new roles added this week",
+  "text4": "Overseas hiring open for UAE, Qatar, Saudi Arabia, Singapore & Japan",
+  "text5": "Free CV review —",
+  "link2": {
+    "text": "send it on WhatsApp",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text6": "Office open Sat–Thu, 9am–7pm",
+  "image1": {
+    "src": "/assets/img/logo-mark-light.svg",
+    "alt": "",
+    "title": null,
+    "width": 38,
+    "height": 38,
+    "loading": "lazy"
+  },
+  "image2": {
+    "src": "/assets/img/logo-mark-dark.svg",
+    "alt": "",
+    "title": null,
+    "width": 38,
+    "height": 38,
+    "loading": "lazy"
+  },
+  "text7": "CareerBridge",
+  "text8": "BD",
+  "text9": "Verified",
+  "link3": {
+    "text": "Find jobs",
+    "href": "/jobs",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link4": {
+    "text": "Overseas",
+    "href": "/jobs?type=Overseas",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link5": {
+    "text": "Companies",
+    "href": "/#companies",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link6": {
+    "text": "Employers",
+    "href": "/employers",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link7": {
+    "text": "Career tips",
+    "href": "/#tips",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text10": "0",
+  "link8": {
+    "text": "WhatsApp us",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "image3": {
+    "src": "/assets/img/logo-mark-light.svg",
+    "alt": "",
+    "title": null,
+    "width": 38,
+    "height": 38,
+    "loading": "lazy"
+  },
+  "image4": {
+    "src": "/assets/img/logo-mark-dark.svg",
+    "alt": "",
+    "title": null,
+    "width": 38,
+    "height": 38,
+    "loading": "lazy"
+  },
+  "text11": "CareerBridge",
+  "text12": "BD",
+  "link9": {
+    "text": "Find jobs",
+    "href": "/jobs",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link10": {
+    "text": "Overseas",
+    "href": "/jobs?type=Overseas",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link11": {
+    "text": "Companies",
+    "href": "/#companies",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link12": {
+    "text": "Employers",
+    "href": "/employers",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link13": {
+    "text": "Career tips",
+    "href": "/#tips",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link14": {
+    "text": "Policies",
+    "href": "/policy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text13": "Dark theme",
+  "link15": {
+    "text": "Chat on WhatsApp",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text14": "We never charge candidates to apply. Office: Sat–Thu, 9am–7pm.",
+  "link16": {
+    "text": "Home",
+    "href": "/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link17": {
+    "text": "Find jobs",
+    "href": "/jobs",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text15": "Job details",
+  "text16": "404",
+  "text17": "That job is no longer listed",
+  "text18": "The role may have been filled or its link changed. Every open role is on the jobs page — or message us and we will point you to similar work.",
+  "link18": {
+    "text": "Browse all jobs",
+    "href": "/jobs",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link19": {
+    "text": "Ask on WhatsApp",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "image5": {
+    "src": "/assets/img/fallback-cover.svg",
+    "alt": "",
+    "title": null,
+    "width": 1200,
+    "height": 500,
+    "loading": "eager"
+  },
+  "text19": "Company",
+  "text20": "Industry · Location",
+  "text21": "Job title",
+  "text22": "Overview",
+  "text23": "Requirements",
+  "text24": "Benefits",
+  "text25": "Company",
+  "text26": "About this role",
+  "text27": "What you will do",
+  "text28": "Requirements",
+  "text29": "Skills we look for",
+  "text30": "Education",
+  "text31": "Salary and benefits",
+  "text32": "Work type and shift",
+  "text33": "Other open roles here",
+  "text34": "Apply in one minute",
+  "text35": "Apply for this role",
+  "text36": "Fill this once. We build a tidy WhatsApp message with your details and a reference ID, then you press send. Send your CV as a PDF in the same chat afterwards.",
+  "text37": "Your saved details",
+  "text38": "Contact",
+  "text39": "Full name",
+  "text40": "WhatsApp number",
+  "text41": "Bangladeshi mobile, 11 digits starting 01.",
+  "text42": "Email",
+  "text43": "optional",
+  "text44": "Where you live",
+  "text45": "Experience",
+  "text46": "Total experience",
+  "text47": "Choose experience",
+  "text48": "Fresher",
+  "text49": "1 year",
+  "text50": "2 years",
+  "text51": "3 years",
+  "text52": "4 years",
+  "text53": "5 years",
+  "text54": "6 years",
+  "text55": "7 years",
+  "text56": "8 years",
+  "text57": "10+ years",
+  "text58": "Current or last role",
+  "text59": "Highest education",
+  "text60": "Choose education",
+  "text61": "SSC",
+  "text62": "HSC",
+  "text63": "Diploma",
+  "text64": "Bachelor's degree",
+  "text65": "Master's degree",
+  "text66": "Professional certificate",
+  "text67": "Notice period",
+  "text68": "Choose notice period",
+  "text69": "Immediate",
+  "text70": "1 week",
+  "text71": "2 weeks",
+  "text72": "1 month",
+  "text73": "2 months",
+  "text74": "3 months",
+  "text75": "Skills and salary",
+  "text76": "Top skills",
+  "text77": "up to 8",
+  "text78": "Press Enter or comma to add. Suggestions:",
+  "text79": "Expected salary",
+  "text80": "per month",
+  "text81": "Optional. The advertised range is a guide, not a rule.",
+  "text82": "Send your CV PDF in WhatsApp after this message.",
+  "text83": "Name the file",
+  "text84": "YourName-Role.pdf",
+  "text85": "and keep it under 2 MB. We read every CV before shortlisting.",
+  "text86": "Save these details for next time. They stay in this browser only — you can clear them from the saved-details card.",
+  "text87": "Send application on WhatsApp",
+  "text88": "Nothing is charged or published here. Your details go straight to our WhatsApp inbox. By sending you agree to our",
+  "link20": {
+    "text": "terms",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text89": "and",
+  "link21": {
+    "text": "privacy policy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text90": "We never charge candidates to apply.",
+  "text91": "Your application is ready in WhatsApp",
+  "text92": "Press send there and your reference ID lands in our inbox. A recruiter replies within one business day. Send your CV PDF in the same chat.",
+  "text93": "CB-000000-XXXX",
+  "link22": {
+    "text": "Open WhatsApp again",
+    "href": "#",
+    "target": "_blank",
+    "rel": "noopener",
+    "title": null
+  },
+  "text94": "Apply to another role",
+  "link23": {
+    "text": "Browse jobs",
+    "href": "/jobs",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text95": "Monthly salary",
+  "text96": "৳0 – ৳0",
+  "text97": "Before tax · paid monthly",
+  "link24": {
+    "text": "Apply now",
+    "href": "#apply",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text98": "Save",
+  "text99": "Share",
+  "text100": "Application deadline",
+  "text101": "00",
+  "text102": "days",
+  "text103": "00",
+  "text104": "hrs",
+  "text105": "00",
+  "text106": "min",
+  "text107": "00",
+  "text108": "sec",
+  "text109": "Time left to apply",
+  "text110": "Key facts",
+  "text111": "No candidate fees",
+  "text112": "We never ask for money to submit a CV, book an interview or process a visa. Report anyone who does.",
+  "link25": {
+    "text": "Read our fee policy",
+    "href": "/policy#refund",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text113": "Keep looking",
+  "text114": "Similar roles",
+  "link26": {
+    "text": "All jobs",
+    "href": "/jobs",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text115": "Recently viewed",
+  "link27": {
+    "text": "Apply now",
+    "href": "#apply",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "image6": {
+    "src": "/assets/img/logo-mark-dark.svg",
+    "alt": "",
+    "title": null,
+    "width": 38,
+    "height": 38,
+    "loading": "lazy"
+  },
+  "text116": "CareerBridge",
+  "text117": "BD",
+  "text118": "A Dhaka recruitment agency placing candidates in local and overseas roles since 2016. Screened by people, applied for on WhatsApp, managed manually end to end.",
+  "text119": "Candidates",
+  "link28": {
+    "text": "Find jobs",
+    "href": "/jobs",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link29": {
+    "text": "Overseas jobs",
+    "href": "/jobs?type=Overseas",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link30": {
+    "text": "Career tips",
+    "href": "/#tips",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link31": {
+    "text": "Saved jobs",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link32": {
+    "text": "Fees & safety",
+    "href": "/#faq",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text120": "Employers",
+  "link33": {
+    "text": "Post a job",
+    "href": "/employers",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link34": {
+    "text": "Our services",
+    "href": "/employers#services",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link35": {
+    "text": "Pricing note",
+    "href": "/employers#pricing",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link36": {
+    "text": "Terms for employers",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link37": {
+    "text": "Fee & refund policy",
+    "href": "/policy#refund",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text121": "Contact",
+  "text122": "WhatsApp",
+  "text123": "Tap to chat · replies until 9pm",
+  "text124": "Get new job alerts on WhatsApp",
+  "text125": "Pick a field — we send one short digest a week. No calls, no spam.",
+  "text126": "Field for alerts",
+  "text127": "Choose a field",
+  "text128": "Join",
+  "text129": "How it works",
+  "text130": "Search",
+  "text131": "Apply on WhatsApp",
+  "text132": "Interview",
+  "text133": "Hired",
+  "text134": "We never charge candidates to apply.",
+  "text135": "2026",
+  "text136": "CareerBridge BD",
+  "text137": ". All rights reserved.",
+  "text138": "A demo theme — all employers are fictional.",
+  "link38": {
+    "text": "Privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link39": {
+    "text": "Terms",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link40": {
+    "text": "Refunds",
+    "href": "/policy#refund",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link41": {
+    "text": "Service delivery",
+    "href": "/policy#delivery",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text139": "Manual screening",
+  "text140": "No candidate fees",
+  "text141": "BAIRA partner",
+  "text142": "BD jobs · 61 districts",
+  "text143": "Saved jobs",
+  "text144": "0",
+  "text145": "role(s) saved in this browser",
+  "link42": {
+    "text": "Browse more jobs",
+    "href": "/jobs",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text146": "Clear",
+  "text147": "Saved jobs stay in this browser only.",
+  "link43": {
+    "text": "Privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text148": "Need help finding a job?"
+}

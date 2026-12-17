@@ -1,0 +1,28 @@
+{
+  "title": "Policies — Privacy, Terms, Fees & Service Delivery | CareerBridge BD",
+  "description": "How CareerBridge BD handles your data, our terms for candidates and employers, the fee and refund policy, and how our recruitment service is delivered.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&h=630&q=80",
+  "imageAlt": null,
+  "og": {
+    "title": "Policies — CareerBridge BD",
+    "description": "Privacy, terms, fee and refund policy, and service delivery for a Bangladesh recruitment agency.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Policies — CareerBridge BD",
+    "description": "Privacy, terms, fee and refund policy, and service delivery."
+  },
+  "schema": null,
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#ffffff\" id=\"theme-color\">",
+    "<meta name=\"theme-color\" content=\"#ffffff\" media=\"(prefers-color-scheme: light)\">",
+    "<meta name=\"theme-color\" content=\"#080d19\" media=\"(prefers-color-scheme: dark)\">"
+  ]
+}

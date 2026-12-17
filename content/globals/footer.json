@@ -1,0 +1,46 @@
+{
+  "text": "",
+  "columns": [
+    {
+      "title": "Pages",
+      "links": [
+        {
+          "text": "Employers",
+          "href": "/employers",
+          "target": null,
+          "rel": null,
+          "title": null
+        },
+        {
+          "text": "Home",
+          "href": "/",
+          "target": null,
+          "rel": null,
+          "title": null
+        },
+        {
+          "text": "Job",
+          "href": "/job",
+          "target": null,
+          "rel": null,
+          "title": null
+        },
+        {
+          "text": "Jobs",
+          "href": "/jobs",
+          "target": null,
+          "rel": null,
+          "title": null
+        },
+        {
+          "text": "Policy",
+          "href": "/policy",
+          "target": null,
+          "rel": null,
+          "title": null
+        }
+      ]
+    }
+  ],
+  "copyright": "© CareerBridge BD"
+}

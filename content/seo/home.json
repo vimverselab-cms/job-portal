@@ -1,0 +1,28 @@
+{
+  "title": "CareerBridge BD — Jobs in Bangladesh & Overseas | Apply on WhatsApp",
+  "description": "Hand-screened jobs in Dhaka, Chattogram and 6 overseas markets. Apply in minutes on WhatsApp — no application fee, no account, no CV uploads before you talk to a recruiter.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1200&h=630&q=80",
+  "imageAlt": null,
+  "og": {
+    "title": "CareerBridge BD — Jobs in Bangladesh & Overseas",
+    "description": "Local and overseas jobs, screened by real recruiters. Apply on WhatsApp in minutes. We never charge candidates to apply.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "CareerBridge BD — Jobs in Bangladesh & Overseas",
+    "description": "Local and overseas jobs, screened by real recruiters. Apply on WhatsApp. No fees for candidates."
+  },
+  "schema": null,
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#ffffff\" id=\"theme-color\">",
+    "<meta name=\"theme-color\" content=\"#ffffff\" media=\"(prefers-color-scheme: light)\">",
+    "<meta name=\"theme-color\" content=\"#080d19\" media=\"(prefers-color-scheme: dark)\">"
+  ]
+}

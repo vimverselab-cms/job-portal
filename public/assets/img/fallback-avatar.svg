@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="Placeholder profile photo">
+  <defs>
+    <linearGradient id="p" x1="0" y1="0" x2="800" y2="800" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#E8EFFF"/>
+      <stop offset="1" stop-color="#D6E2F8"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#p)"/>
+  <circle cx="400" cy="316" r="126" fill="#B9CAE4"/>
+  <path d="M160 760c0-132 108-238 240-238s240 106 240 238z" fill="#B9CAE4"/>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="CareerBridge BD logo">
+  <defs>
+    <linearGradient id="cb-d" x1="6" y1="2" x2="42" y2="46" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#A9C2FF"/>
+      <stop offset=".5" stop-color="#6C96FF"/>
+      <stop offset="1" stop-color="#3B62D6"/>
+    </linearGradient>
+  </defs>
+  <rect x="1.5" y="1.5" width="45" height="45" rx="13" fill="url(#cb-d)"/>
+  <rect x="1.5" y="1.5" width="45" height="45" rx="13" fill="none" stroke="#DBE6FF" stroke-opacity=".35"/>
+  <path d="M12 33V21M36 33V21" stroke="#0B1222" stroke-width="3.4" stroke-linecap="round" opacity=".85"/>
+  <path d="M9.5 24.5c0-7 6.3-12 14.5-12s14.5 5 14.5 12" stroke="#0B1222" stroke-width="3.4" stroke-linecap="round" fill="none" opacity=".85"/>
+  <path d="M24 36.5V26m0 0-4.6 4.6M24 26l4.6 4.6" stroke="#FDBA74" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="24" cy="24" r="1.9" fill="#B8E85F"/>
+</svg>

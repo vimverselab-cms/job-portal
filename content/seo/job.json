@@ -1,0 +1,28 @@
+{
+  "title": "Job details — CareerBridge BD",
+  "description": "Full job details, salary, deadline countdown and a short application form that sends your short CV summary to a career adviser on WhatsApp.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=1200&h=630&q=80",
+  "imageAlt": null,
+  "og": {
+    "title": "Job details — CareerBridge BD",
+    "description": "Salary, deadline, requirements and a one-minute WhatsApp application.",
+    "type": "job"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Job details — CareerBridge BD",
+    "description": "Salary, deadline, requirements and a one-minute WhatsApp application."
+  },
+  "schema": null,
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#ffffff\" id=\"theme-color\">",
+    "<meta name=\"theme-color\" content=\"#ffffff\" media=\"(prefers-color-scheme: light)\">",
+    "<meta name=\"theme-color\" content=\"#080d19\" media=\"(prefers-color-scheme: dark)\">"
+  ]
+}
